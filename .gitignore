@@ -1,0 +1,17 @@
+﻿# SquareLine Studio
+My-Dashboard/cache/
+My-Dashboard/backup/
+MyDashboard/cache/
+MyDashboard/backup/
+
+# Build output
+build/
+out/
+cmake-build-*/
+
+# IDE / OS
+.vscode/
+.idea/
+*.log
+Thumbs.db
+Desktop.ini
